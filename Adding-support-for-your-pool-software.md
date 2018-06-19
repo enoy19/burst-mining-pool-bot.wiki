@@ -1,4 +1,4 @@
-Fork this repositor, add your custom WalletDataGatherer implementation and then make a pull request against **develop**.
+Fork this repository, add your custom WalletDataGatherer implementation and then make a pull request against **develop**.
 
 Create a new class in the `io.enoy.burst.bot.data.gatherer` package of the `burst-mining-pool-bot-data-gatherer` module. 
 The class must implement the `WalletDataGatherer` interface. Define a profile for your WalletDataGatherer by
