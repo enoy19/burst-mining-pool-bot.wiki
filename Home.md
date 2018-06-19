@@ -1,0 +1,1 @@
+Welcome to the burst-mining-pool-bot wiki!
