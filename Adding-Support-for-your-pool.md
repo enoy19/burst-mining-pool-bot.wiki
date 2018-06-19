@@ -1,0 +1,1 @@
+Fork this repository and add your custom WalletDataGatherer implementation and then make a pull request against **develop**.
