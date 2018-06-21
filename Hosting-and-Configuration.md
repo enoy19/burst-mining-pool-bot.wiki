@@ -4,7 +4,7 @@
 * bash
 
 # Hosting
-You need to download the latest release (coming soon) of the executable jar or compile it yourself. 
+You need to download the latest release (coming soon) of the executable jar or [compile](https://github.com/enoy19/burst-mining-pool-bot/wiki/Compiling) it yourself. 
 The Spring-Boot executable jar can easily be used as a Unix/Linux service. 
 More information: [Installing Spring Boot Applications](https://docs.spring.io/spring-boot/docs/current/reference/html/deployment-install.html#deployment-service).
 
