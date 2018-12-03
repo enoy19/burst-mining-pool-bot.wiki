@@ -16,8 +16,7 @@ Define the profile inside the `application.properties` by setting `spring.profil
 a supported pool. Example: `spring.profiles.active=crypto-guru`.
 
 ### Currently supported pools:
-* CryptoGuru Mining Pool Software (profile: **crypto-guru**)
-  * cryptoguru.allminers.url - URL to the all miners table. Example: https://50-50-pool.burst.cryptoguru.org/miners
+* See [README.md](https://github.com/enoy19/burst-mining-pool-bot#supported-mining-pools)
 
 ## Telegram Bot
 ```
@@ -40,8 +39,8 @@ bot.token=123456789:NeverShareYourToken
 bot.username=MyBurstBot
 
 # Mining Pool configuration
-spring.profiles.active=crypto-guru
-cryptoguru.allminers.url=https://50-50-pool.burst.cryptoguru.org/miners
+spring.profiles.active=minertable
+pool.url.base=https://50-50-pool.burst.cryptoguru.org
 
 # Optional donation addresses
 host.donation.address=BURST-AAAA-BBBB-CCCC-DDDDD
